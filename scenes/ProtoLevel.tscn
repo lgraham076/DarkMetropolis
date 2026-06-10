@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dlikbdf1tgdak"]
 
-[ext_resource type="PackedScene" uid="uid://h2b1ogqbbvy2" path="res://scenes/player.tscn" id="1_p5kcx"]
+[ext_resource type="PackedScene" uid="uid://ddbi2yt4ihdnk" path="res://scenes/proto.tscn" id="1_p5kcx"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_p5kcx"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -27,15 +27,14 @@ environment = SubResource("Environment_6uhew")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="Player" parent="." unique_id=450687863 instance=ExtResource("1_p5kcx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.060866, 0)
-
-[node name="Camera3D" type="Camera3D" parent="Player" unique_id=412580244]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36540186, 0.6834891, 1.7181076)
-current = true
-
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=677365060]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.224777, 0, 0)
 use_collision = true
 size = Vector3(100, 1, 100)
 material = SubResource("StandardMaterial3D_p5kcx")
+
+[node name="Player" parent="." unique_id=1086381633 instance=ExtResource("1_p5kcx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0849704, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Player" unique_id=599873389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2128803, 1.6649556)

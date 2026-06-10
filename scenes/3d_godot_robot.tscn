@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://c6h8cvli5gtvy"]
+
+[ext_resource type="PackedScene" uid="uid://brwqsjnbh25bp" path="res://assets/godotprotobot/3DGodotRobot.glb" id="1_yir8j"]
+
+[node name="3DGodotRobot" unique_id=1275960554 instance=ExtResource("1_yir8j")]
